@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AYI Digital — сайты для бизнеса в Алматы</title>
+<meta name="description" content="Веб-студия AYI Digital: лендинги, сайты-визитки и сайты с онлайн-записью для малого бизнеса в Алматы. Цены от 100 000 ₸, срок от 3 дней.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#17171a;--card2:#1f1f23;--line:#26262b;--ink:#f5f5f2;--mute:#a1a1a8;--acc:#d7ff3c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible+span{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(36px,5.2vw,64px);letter-spacing:-.03em}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+p{margin:0}
+.mu{color:var(--mute)}
+section{padding:40px 0}
+.intro{color:var(--mute);max-width:36em;margin-bottom:22px}
+nav .w{display:flex;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center;font-style:normal;font-weight:800}
+.logo span{display:flex;flex-direction:column;line-height:1.2}.logo small{color:var(--mute);font-size:13px}.logo b{font-size:17px}
+.tabs{display:flex;gap:6px;margin-left:auto;padding:6px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.tabs a{padding:10px 16px;border-radius:999px;color:var(--mute);text-decoration:none;font-size:14px;font-weight:600}
+.tabs a:hover{color:var(--ink)}.tabs a.on{background:var(--acc);color:var(--bg);font-weight:700}
+.pill{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:999px;background:var(--card2);border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:14px}
+nav .pill{margin-left:auto}.tabs+.pill{margin-left:0}
+@media(max-width:860px){.tabs{display:none}}
+.hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding-top:32px;padding-bottom:56px}
+.hero>div{flex:1 1 400px}
+.lead{margin-top:20px;font-size:18px;color:var(--mute);max-width:34em}
+.glow{border-radius:28px;padding:26px;background:radial-gradient(90% 110% at 100% 0%,rgba(215,255,60,.62) 0%,rgba(215,255,60,.14) 38%,rgba(215,255,60,0) 62%),#141416;border:1px solid #2a2a2f;box-shadow:0 30px 80px -40px rgba(215,255,60,.45)}
+.tag{display:inline-flex;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:14px;font-weight:600}
+.big{margin-top:28px;font-weight:800;letter-spacing:-.03em;line-height:1;font-size:clamp(48px,6vw,72px)}.big small{font-size:.55em;color:#c9c9c4}
+.meta{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.meta b{padding:6px 12px;border-radius:10px;background:var(--acc);color:var(--bg)}
+.acts{display:flex;justify-content:space-between;gap:8px;margin-top:24px}
+.acts a{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;font-size:13px;font-weight:600}
+.acts i{width:60px;height:60px;border-radius:50%;background:var(--card2);display:grid;place-items:center}
+.acts a:first-child i{background:var(--acc);color:var(--bg)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px;margin-bottom:20px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:10px}
+.row{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:22px;background:var(--card);border:1px solid #222226}
+.ic{flex:none;width:48px;height:48px;border-radius:50%;background:#232327;color:var(--acc);display:grid;place-items:center;font-weight:800;font-size:15px}
+.tx{flex:1}.tx b,.pr b{display:block;font-size:17px}.tx span{display:block;color:var(--mute);font-size:14px;line-height:1.45}
+.pr{flex:none;text-align:right}.pr b{white-space:nowrap;font-size:16px}.pr span{display:block;font-size:13px;color:var(--acc);white-space:nowrap}
+@media(max-width:480px){.row{flex-wrap:wrap}.pr{flex-basis:100%;text-align:left;padding-left:64px;display:flex;gap:10px;align-items:baseline}.pr:empty{display:none}}
+.split{display:flex;flex-wrap:wrap;gap:12px}
+.box{padding:24px;border-radius:26px;background:var(--card);border:1px solid #222226}
+fieldset{border:0;margin:0 0 22px;padding:0}fieldset:last-child{margin:0}
+legend{font-weight:700;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #2f2f35;background:var(--card2);font-size:15px;font-weight:600;cursor:pointer}
+.chip input:checked+span{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:800}
+.res{display:flex;flex-direction:column;gap:10px;background:radial-gradient(100% 80% at 100% 0%,rgba(215,255,60,.35),rgba(215,255,60,0) 60%),#141416;border-color:#2a2a2f}
+.res .t{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:800}.res .p{font-size:34px;letter-spacing:-.03em;font-weight:800}
+.btn{display:flex;align-items:center;justify-content:center;height:52px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--bg);font-weight:800;text-decoration:none}
+.res .btn{margin-top:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+.card{padding:22px;border-radius:22px;background:var(--card);border:1px solid #222226;display:flex;flex-direction:column;gap:6px}
+.card b{font-size:18px}.num{width:36px;height:36px;border-radius:50%;background:#232327;color:var(--acc);display:grid;place-items:center;font-weight:800;margin-bottom:8px}
+.lume{flex:3 1 460px;display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.shot{flex:1 1 260px;aspect-ratio:16/10;border-radius:18px;background:radial-gradient(80% 100% at 90% 10%,rgba(215,255,60,.5),rgba(215,255,60,0) 60%),#232327;display:flex;align-items:flex-end;padding:18px;font-size:30px;font-weight:800}
+.lume>div:last-child{flex:1 1 220px}
+.lume ul{margin:12px 0 18px;padding-left:18px;color:var(--mute)}
+.lume .btn{display:inline-flex}
+.side{flex:1 1 260px;display:flex;flex-direction:column;gap:12px}
+.ghost{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;border:1px solid #3a3a40;font-weight:700;text-decoration:none;margin-top:14px}
+.slot{padding:22px;border-radius:26px;border:2px dashed #2f2f35;color:var(--mute)}.slot b{display:block;color:var(--ink);font-size:17px}
+.audit{display:flex;flex-wrap:wrap;gap:28px;align-items:center;padding:clamp(24px,4vw,44px);border-radius:32px;background:var(--acc);color:var(--bg)}
+.audit>div{flex:1 1 340px}.audit p{margin-top:10px;font-size:17px;color:#2b2f12}
+.audit ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.audit li{padding:14px 16px;border-radius:16px;background:rgba(11,11,12,.08);font-weight:600}
+.audit .btn{background:var(--bg);color:var(--acc);margin-top:14px}
+.faq{display:flex;flex-direction:column;gap:10px;max-width:860px}
+.q{border-radius:20px;background:var(--card);border:1px solid #222226}
+.q summary{list-style:none;display:flex;align-items:center;gap:12px;padding:18px 20px;font-size:17px;font-weight:700;cursor:pointer}
+.q summary::-webkit-details-marker{display:none}
+.pm{margin-left:auto;flex:none;width:32px;height:32px;border-radius:50%;background:#232327;position:relative}
+.pm::before,.pm::after{content:"";position:absolute;left:10px;right:10px;top:15px;height:2px;background:var(--acc)}
+.pm::after{transform:rotate(90deg)}.q[open] .pm::after{display:none}
+.q p{padding:0 20px 18px;color:var(--mute)}
+.ch{display:flex;justify-content:space-between;gap:12px;padding:18px 20px;border-radius:20px;background:var(--card)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:40px;color:var(--mute);font-size:14px;border-top:1px solid #222226}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a class="logo" href="#top"><i>A</i><span><small>Веб-студия</small><b>AYI Digital</b></span></a>
+<div class="tabs"><a class="on" href="#services">Услуги</a><a href="#quiz">Подбор</a><a href="#works">Работы</a><a href="#faq">Вопросы</a></div>
+<a class="pill" href="#contact">Обсудить сайт</a>
+</div></nav>
+
+<header class="w hero" id="top">
+<div>
+<h1>Сайт, через который вам пишут клиенты</h1>
+<p class="lead">Делаем сайты и лендинги для малого бизнеса в Алматы. Ваши услуги, цены, отзывы и кнопка «Написать в WhatsApp» на одной странице, которая открывается с телефона за секунду.</p>
+</div>
+<div>
+<div class="glow">
+<span class="tag">Лендинг под ключ</span>
+<div class="big">100 000<small> ₸</small></div>
+<div class="meta"><b>3–5 дней</b><span>услуги, цены, фото и кнопка WhatsApp</span></div>
+</div>
+<div class="acts">
+<a href="#contact"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></i>Обсудить</a>
+<a href="#works"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></i>Работы</a>
+<a href="#quiz"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></i>Подбор</a>
+<a href="#faq"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg></i>Вопросы</a>
+</div>
+</div>
+</header>
+
+<section id="services"><div class="w">
+<div class="head"><h2>Услуги и цены</h2><span class="mu">Цены за готовый сайт под ключ</span></div>
+<div class="list"><div class="row"><span class="ic">Л</span><div class="tx"><b>Лендинг</b><span>Одна страница о вашем бизнесе: услуги, цены, фото, отзывы, кнопка связи.</span></div><div class="pr"><b>100 000 ₸</b><span>3–5 дней</span></div></div><div class="row"><span class="ic">В</span><div class="tx"><b>Сайт-визитка</b><span>Несколько страниц: о компании, услуги, работы, контакты.</span></div><div class="pr"><b>150 000 ₸</b><span>до 2 недель</span></div></div><div class="row"><span class="ic">З</span><div class="tx"><b>Онлайн-запись и заявки</b><span>Клиент сам выбирает время или оставляет заявку, вы получаете её в WhatsApp или Telegram.</span></div><div class="pr"><b>200 000 ₸</b><span>сайт с записью</span></div></div><div class="row"><span class="ic">2Г</span><div class="tx"><b>Карточка в 2ГИС и картах</b><span>Связываем сайт с 2ГИС и картами, чтобы вас находили рядом.</span></div><div class="pr"><b></b><span></span></div></div><div class="row"><span class="ic">Д</span><div class="tx"><b>Домен и хостинг</b><span>Подключаем адрес сайта и следим, чтобы он работал.</span></div><div class="pr"><b>отдельно</b><span></span></div></div><div class="row"><span class="ic">П</span><div class="tx"><b>Поддержка</b><span>Меняем цены, фото и тексты, когда вам нужно.</span></div><div class="pr"><b>от 20 000 ₸</b><span>в месяц</span></div></div></div>
+</div></section>
+
+<section id="quiz"><div class="w">
+<h2>Какой сайт вам подходит?</h2>
+<p class="intro">Ответьте на три вопроса, и мы покажем подходящий вариант и цену. Без звонков и регистрации.</p>
+<div class="split">
+<form class="box" id="qz" style="flex:2 1 420px"><fieldset><legend>1. Чем вы занимаетесь?</legend><div class="chips"><label class="chip"><input type="radio" name="q0" value="0" checked><span>Салон, услуги</span></label><label class="chip"><input type="radio" name="q0" value="1"><span>Кафе, доставка</span></label><label class="chip"><input type="radio" name="q0" value="2"><span>Магазин</span></label><label class="chip"><input type="radio" name="q0" value="3"><span>Другое</span></label></div></fieldset><fieldset><legend>2. Что для вас важнее всего?</legend><div class="chips"><label class="chip"><input type="radio" name="q1" value="0"><span>Чтобы писали в WhatsApp</span></label><label class="chip"><input type="radio" name="q1" value="1" checked><span>Онлайн-запись</span></label><label class="chip"><input type="radio" name="q1" value="2"><span>Показать работы</span></label></div></fieldset><fieldset><legend>3. Когда нужен сайт?</legend><div class="chips"><label class="chip"><input type="radio" name="q2" value="0"><span>На этой неделе</span></label><label class="chip"><input type="radio" name="q2" value="1" checked><span>В этом месяце</span></label><label class="chip"><input type="radio" name="q2" value="2"><span>Пока присматриваюсь</span></label></div></fieldset></form>
+<div class="box res" style="flex:1 1 300px" aria-live="polite">
+<span class="mu">Вам подойдёт</span>
+<span class="t" id="rt">Сайт с онлайн-записью</span>
+<span class="p" id="rp">200 000 ₸</span>
+<span class="mu" id="rd">Клиент сам выбирает время, заявка приходит вам в WhatsApp.</span>
+<a class="btn" href="#contact">Обсудить этот вариант</a>
+</div>
+</div>
+</div></section>
+
+<section id="process"><div class="w">
+<h2>Как работаем</h2>
+<p class="intro">От первого звонка до готового сайта. На каждом шаге вы видите результат и вносите правки.</p>
+<div class="grid"><div class="card"><span class="num">1</span><b>Знакомство</b><span class="mu">Узнаём о вашем бизнесе, клиентах и что должен делать сайт.</span></div><div class="card"><span class="num">2</span><b>Макет</b><span class="mu">Показываем, как будет выглядеть сайт, правим по вашим замечаниям.</span></div><div class="card"><span class="num">3</span><b>Разработка</b><span class="mu">Собираем сайт, наполняем текстами и фото, проверяем на телефоне.</span></div><div class="card"><span class="num">4</span><b>Запуск</b><span class="mu">Подключаем домен, отдаём доступы и показываем, как всё работает.</span></div></div>
+</div></section>
+
+<section id="works"><div class="w">
+<h2>Наши работы</h2>
+<p class="intro">Живые сайты, которые можно открыть и посмотреть с телефона.</p>
+<div class="split">
+<div class="box lume">
+<div class="shot">Lumé</div>
+<div><b style="font-size:20px;line-height:1.2;display:block">Сайт салона красоты с онлайн-записью</b>
+<ul><li>Услуги и цены</li><li>Запись на время онлайн</li><li>Адаптирован под телефон</li></ul>
+<a class="btn" href="https://ayi-beauty-booking.onrender.com" target="_blank" rel="noopener">Открыть сайт</a></div>
+</div>
+<div class="side">
+<div class="box"><span style="color:var(--acc);font-size:14px;font-weight:700">Массажный салон</span><b style="display:block;margin:6px 0;font-size:20px">Em.Del Relaxx</b><span class="mu">Сайт с онлайн-записью и системой управления салоном.</span><a class="ghost" href="https://www.em-del.kz" target="_blank" rel="noopener">Открыть сайт</a></div>
+<div class="slot"><b>Здесь будет ваш сайт</b>Следующая работа в портфолио.</div>
+</div>
+</div>
+</div></section>
+
+<section id="audit"><div class="w"><div class="audit">
+<div><h2>Бесплатно разберём вашу карточку в 2ГИС</h2><p>Пришлите ссылку на карточку, и мы покажем, что видит клиент и чего не хватает, чтобы он вам написал.</p></div>
+<div><ol><li>1 · Смотрим карточку глазами клиента</li><li>2 · Показываем, чего не хватает: сайт, цены, кнопка связи</li><li>3 · Присылаем короткий разбор</li></ol><a class="btn" href="#contact">Хочу разбор</a></div>
+</div></div></section>
+
+<section id="faq"><div class="w">
+<h2>Частые вопросы</h2>
+<p class="intro">Коротко о сроках, оплате и правках.</p>
+<div class="faq"><details class="q" open><summary>Сколько делается сайт?<span class="pm" aria-hidden="true"></span></summary><p>Лендинг 3–5 дней, сайт-визитка до двух недель.</p></details><details class="q"><summary>Нужно ли готовить тексты и фото?<span class="pm" aria-hidden="true"></span></summary><p>Нет. Мы собираем сайт и наполняем его текстами и фото, а вы проверяете и вносите правки.</p></details><details class="q"><summary>Что оплачивается отдельно?<span class="pm" aria-hidden="true"></span></summary><p>Домен и хостинг. Мы сами подключаем адрес сайта и следим, чтобы он работал.</p></details><details class="q"><summary>Можно ли менять сайт после запуска?<span class="pm" aria-hidden="true"></span></summary><p>Да, есть поддержка от 20 000 ₸ в месяц: меняем цены, фото и тексты, когда нужно.</p></details></div>
+</div></section>
+
+<section id="contact" style="padding-bottom:72px"><div class="w">
+<h2>Обсудим ваш сайт</h2>
+<p class="intro">Напишите, чем занимаетесь, и мы предложим, каким может быть ваш сайт. Консультация ни к чему не обязывает.</p>
+<div class="list">
+<div class="ch"><b>Город</b><span class="mu">Алматы</span></div>
+</div>
+</div></section>
+
+<footer><div class="w"><span>AYI Digital · сайты для бизнеса</span><span>Алматы</span></div></footer>
+<script>
+{
+const R=[["Лендинг","100 000 ₸","Одна страница: услуги, цены, фото, кнопка WhatsApp. 3–5 дней."],["Сайт с онлайн-записью","200 000 ₸","Клиент сам выбирает время, заявка приходит вам в WhatsApp."],["Сайт-визитка","150 000 ₸","Несколько страниц: о компании, услуги, работы, контакты. До 2 недель."]];
+const f=document.getElementById('qz');
+const show=()=>{const v=f.querySelector('input[name=q1]:checked');const r=R[v?+v.value:0];document.getElementById('rt').textContent=r[0];document.getElementById('rp').textContent=r[1];document.getElementById('rd').textContent=r[2];};
+f.addEventListener('change',show);show();
+}
+</script>
+</body>
+</html>
